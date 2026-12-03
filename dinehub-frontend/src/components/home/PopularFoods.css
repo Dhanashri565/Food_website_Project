@@ -1,0 +1,207 @@
+.popular-foods-section {
+  padding: 90px 0;
+  background: #121212;
+}
+
+/* Heading */
+
+.popular-foods-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+.popular-foods-heading .section-tag {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.popular-foods-heading h2 {
+  color: #FFFFFF;
+  font-size: clamp(30px, 4vw, 43px);
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.popular-foods-heading h2 span {
+  color: #FF8C42;
+}
+
+.popular-foods-heading p {
+  color: #B0B0B0;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.popular-view-all {
+  color: #FF8C42;
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+  padding-bottom: 5px;
+}
+
+/* Grid */
+
+.popular-foods-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+/* Food card */
+
+.food-card {
+  overflow: hidden;
+  background: #1E1E1E;
+  border: 1px solid #333333;
+  border-radius: 13px;
+  transition: 0.3s ease;
+}
+
+.food-card:hover {
+  transform: translateY(-7px);
+  border-color: #FF8C42;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Image */
+
+.food-image {
+  position: relative;
+  height: 190px;
+  overflow: hidden;
+}
+
+.food-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.food-card:hover .food-image img {
+  transform: scale(1.08);
+}
+
+.food-tag {
+  position: absolute;
+  top: 13px;
+  left: 13px;
+  padding: 7px 10px;
+  background: #FF8C42;
+  color: #121212;
+  border-radius: 5px;
+  font-size: 9px;
+  font-weight: 800;
+}
+
+.food-rating {
+  position: absolute;
+  top: 13px;
+  right: 13px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 7px 10px;
+  border-radius: 5px;
+  background: rgba(0, 0, 0, 0.75);
+  color: #F4B942;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* Details */
+
+.food-details {
+  padding: 19px;
+}
+
+.food-restaurant {
+  color: #FF8C42;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.food-details h3 {
+  color: #FFFFFF;
+  font-size: 17px;
+  font-weight: 700;
+  margin-top: 9px;
+}
+
+.food-description {
+  min-height: 42px;
+  margin-top: 9px;
+  color: #999999;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* Price and button */
+
+.food-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 18px;
+  padding-top: 15px;
+  border-top: 1px solid #333333;
+}
+
+.food-price span {
+  color: #FFFFFF;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.add-cart-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 17px;
+  border: none;
+  border-radius: 7px;
+  background: #FF8C42;
+  color: #121212;
+  font-size: 12px;
+  font-weight: 800;
+  transition: 0.3s;
+}
+
+.add-cart-button:hover {
+  background: #ff7624;
+  transform: scale(1.04);
+}
+
+/* Responsive */
+
+@media (max-width: 1100px) {
+  .popular-foods-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .popular-foods-section {
+    padding: 65px 0;
+  }
+
+  .popular-foods-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .popular-foods-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .food-image {
+    height: 230px;
+  }
+}

@@ -1,0 +1,151 @@
+.order-success-page {
+  min-height: 80vh;
+  background: #121212;
+  padding: 80px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.order-success-card {
+  width: 100%;
+  max-width: 650px;
+  background: #1E1E1E;
+  border: 1px solid #333;
+  border-radius: 18px;
+  padding: 50px 40px;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.35);
+}
+
+.success-icon {
+  width: 90px;
+  height: 90px;
+  margin: 0 auto 25px;
+  border-radius: 50%;
+  background: rgba(76, 175, 80, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.success-icon svg {
+  font-size: 58px;
+  color: #4CAF50;
+}
+
+.order-success-card h1 {
+  font-size: 32px;
+  margin-bottom: 15px;
+  color: #FFFFFF;
+}
+
+.success-message {
+  max-width: 500px;
+  margin: 0 auto 30px;
+  color: #B0B0B0;
+  line-height: 1.7;
+  font-size: 15px;
+}
+
+.order-info {
+  background: #181818;
+  border: 1px solid #333;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 30px 0;
+}
+
+.order-info p {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 13px 0;
+  border-bottom: 1px solid #333;
+  margin: 0;
+}
+
+.order-info p:last-child {
+  border-bottom: none;
+}
+
+.order-info span {
+  color: #999;
+  font-size: 14px;
+}
+
+.order-info strong {
+  color: #FFFFFF;
+  font-size: 14px;
+}
+
+.order-info p:first-child strong {
+  color: #4CAF50;
+}
+
+.success-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.order-again-button,
+.home-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  padding: 14px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 700;
+  transition: all 0.3s ease;
+}
+
+.order-again-button {
+  background: #FF8C42;
+  color: #121212;
+}
+
+.order-again-button:hover {
+  background: #ff7624;
+  transform: translateY(-2px);
+}
+
+.home-button {
+  background: transparent;
+  color: #FF8C42;
+  border: 1px solid #FF8C42;
+}
+
+.home-button:hover {
+  background: #FF8C42;
+  color: #121212;
+}
+
+@media (max-width: 600px) {
+  .order-success-page {
+    padding: 50px 15px;
+  }
+
+  .order-success-card {
+    padding: 35px 20px;
+  }
+
+  .order-success-card h1 {
+    font-size: 25px;
+  }
+
+  .success-message {
+    font-size: 14px;
+  }
+
+  .order-info p {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 5px;
+  }
+}

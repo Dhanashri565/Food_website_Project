@@ -1,0 +1,37 @@
+.signup-terms {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 8px 0 25px;
+  color: #999999;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.signup-terms input {
+  margin-top: 3px;
+  accent-color: #FF8C42;
+  flex-shrink: 0;
+}
+
+.signup-terms span {
+  cursor: pointer;
+}
+
+/* Signup page spacing */
+
+.auth-form-container form {
+  width: 100%;
+}
+
+.auth-form-container .auth-input-group {
+  margin-bottom: 20px;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+  .signup-terms {
+    font-size: 11px;
+  }
+}
